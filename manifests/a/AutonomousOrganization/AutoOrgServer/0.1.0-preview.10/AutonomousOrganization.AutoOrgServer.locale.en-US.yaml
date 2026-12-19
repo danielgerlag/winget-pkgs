@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: AutonomousOrganization.AutoOrgServer
+PackageVersion: 0.1.0-preview.10
+PackageLocale: en-US
+Publisher: Autonomous Organization
+PublisherUrl: https://github.com/autonomous-organization
+PublisherSupportUrl: https://github.com/danielgerlag/auto-org/issues
+Author: Daniel Gerlag
+PackageName: auto-org Server (aorg-server)
+PackageUrl: https://danielgerlag.github.io/auto-org/
+License: MIT
+Copyright: Copyright (c) 2026 Daniel Gerlag
+ShortDescription: No-code server that hosts auto-org (.aorg) specifications and sealed OrgIR bundles.
+Description: aorg-server hosts any auto-org (.aorg) specification or sealed .orgir.json bundle without writing host code. It includes the .aorg compiler and verifier, declarative HTTP, MCP, and CLI tools, HTTP extern function dispatch, durable persistence, OpenTelemetry export, an approval inbox, and the live Visualizer UI. It ships as a self-contained binary, so no .NET SDK is required.
+Moniker: aorg-server
+Tags:
+- aorg
+- auto-org
+- server
+- ai-agents
+- orleans
+- formal-verification
+- mcp
+ReleaseNotesUrl: https://github.com/danielgerlag/auto-org/releases/tag/v0.1.0-preview.10
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://danielgerlag.github.io/auto-org/
+- DocumentLabel: Installing
+  DocumentUrl: https://danielgerlag.github.io/auto-org/installing
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
